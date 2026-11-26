@@ -93,7 +93,7 @@ By saving your logic in an abstraction, you can create modules that can be used 
 
 2. Copy br.noise.1.0.maxpat and br.noise.ui.1.0.maxpat into the same folder as the Max patch you are using (br.noise.ui.1.0 uses br.noise.1.0).
 
-3. For the version with controls, create a bpatcher object. Then, go inside of its inspector, select "choose" next to "Patcher File" and select br.noise.ui.1.0.maxpat. Size the bpatcher to 160 x 82 to show all of the controls.
+3. For the version with controls, create a bpatcher object. Then, go inside of its inspector, select "choose" next to "Patcher File" and select br.noise.ui.1.0.maxpat. Size the bpatcher to 106 x 82 to show all of the controls.
 
 4. For the plain object, create an object called br.noise.1.0 ([br.noise.1.0], do not include brackets) and control it through its inlets (see below).
 
